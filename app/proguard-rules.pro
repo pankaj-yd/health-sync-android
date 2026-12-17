@@ -1,0 +1,4 @@
+-keep class androidx.health.connect.** { *; }
+-dontwarn androidx.health.connect.**
+-keep class com.pankaj.shealthbackfill.model.** { *; }
+-keepattributes Signature,InnerClasses,EnclosingMethod

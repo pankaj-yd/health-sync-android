@@ -1,0 +1,20 @@
+# Gradle & build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.cxx/
+
+# Local environment & IDE
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Built packages & exported user data
+*.apk
+*.aab
+*.ap_
+*.dex
+*.zip
